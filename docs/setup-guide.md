@@ -275,7 +275,7 @@ The Overview and the wizard's **Server check** step show a red warning when this
 
 Each database keeps its own Connection URL, such as `https://<host>/mcp/sales_db` and `https://<host>/mcp/demo_db`. If the Overview doesn't show the warning, you don't need this line.
 
-With the Recommended or Premium package, we'll do it with you.
+With the Pro package, we'll do it with you. With Premium, we'll do it for you.
 
 ## Staging and duplicate databases
 

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Odoo-16.0%20%7C%2017.0%20%7C%2018.0%20%7C%2019.0-714B67" alt="Odoo 16.0 | 17.0 | 18.0 | 19.0">
+  <img src="https://img.shields.io/badge/Odoo-16.0%20%7C%2017.0%20%7C%2018.0%20%7C%2019.0%20%7C%2020.0-714B67" alt="Odoo 16.0 | 17.0 | 18.0 | 19.0 | 20.0">
   <img src="https://img.shields.io/badge/License-OPL--1-0A1628" alt="License OPL-1">
   <img src="https://img.shields.io/badge/Price-from%20%24200%20USD-FF6B2B" alt="From $200 USD">
 </p>
@@ -18,6 +18,8 @@
   <a href="https://apps.odoo.com/apps/modules/19.0/th_mcp_server">
     <b>⬇&nbsp;&nbsp;Get it on Odoo Apps</b>
   </a>
+  <br>
+  <a href="https://apps.odoo.com/apps/modules/19.0/th_mcp_server_pro">Pro</a> · <a href="https://apps.odoo.com/apps/modules/19.0/th_mcp_server_premium">Premium</a>
 </p>
 
 ---
@@ -105,14 +107,14 @@ The Playground, running a create as a dry run for the Sales team key.
 | Multi-database without dbfilter        |          –           |            ✓             |
 | Setup wizard & connection test         |          –           |            ✓             |
 | No-code custom tools                   |          –           |            ✓             |
-| Setup help and user training           |          –           | Recommended & Premium    |
+| Setup help and user training           |          –           |     Pro & Premium        |
 
 ## What it doesn't do
 
 - It doesn't run on Odoo Online (SaaS). You need Odoo.sh or your own server.
 - It doesn't undo AI changes. Dry run and confirmation stop mistakes before they happen.
 - It isn't a chat window inside Odoo. You keep using your own AI assistant.
-- Servers with several databases need one line added to the Odoo config. With Recommended or Premium, we add it with you.
+- Servers with several databases need one line added to the Odoo config. With Pro, we add it with you. With Premium, we add it for you.
 
 ## Your data
 
@@ -129,15 +131,21 @@ Only the fields and records your access rules allow are sent, and only to the AI
 
 Take the plugin on its own, or let us set it up and help your team use it well.
 
-|                  | **Basic**                    | **Recommended** ⭐                                   | **Premium**                                             |
+|                  | **Basic**                    | **Pro** ⭐                                           | **Premium**                                             |
 | ---------------- | :--------------------------: | :-------------------------------------------------: | :-----------------------------------------------------: |
-| **Price**        | **$200**                     | **$500**                                            | **Custom quote**                                        |
-| What you get     | The plugin from Odoo Apps    | The $200 plugin plus $300 of services from TechHive | Everything in Recommended, plus coaching and a review   |
+| **Price**        | **$200**                     | **$500**                                            | **$790**                                                |
+| What you get     | The plugin from Odoo Apps    | The $200 plugin plus $300 of setup and training     | Pro, plus $290 of deployment, support and coaching      |
 | Every feature    | ✓                            | ✓                                                   | ✓                                                       |
-| Setup help       | You use the setup wizard     | We install and connect it with you                  | We install and connect it with you                      |
+| Setup            | You use the setup wizard     | We install and connect it with you on a call        | We deploy it on your server or Odoo.sh for you          |
 | User training    | –                            | ✓                                                   | ✓                                                       |
+| Support          | –                            | –                                                   | 10 hours, used within 90 days                           |
 | Prompt coaching  | –                            | –                                                   | ✓                                                       |
 | Prompt review after a month | –                 | –                                                   | ✓                                                       |
+| **Get it**       | [MCP Server for AI Agents](https://apps.odoo.com/apps/modules/19.0/th_mcp_server) | [MCP for AI Agents Pro](https://apps.odoo.com/apps/modules/19.0/th_mcp_server_pro) | [MCP for AI Agents Premium](https://apps.odoo.com/apps/modules/19.0/th_mcp_server_premium) |
+
+Each Package is its own listing on Odoo Apps, and Pro and Premium install the plugin with them. After you buy Pro or Premium, we email you within one working day to book a session.
+
+**Support hours.** Premium includes 10 hours for setup questions, access rules and custom tools, used within 90 days of your purchase. After that, our rate is $29/hour.
 
 **Prompt coaching.** Most people who use an ERP are not prompt engineers. The data is already in Odoo, it just needs the right question. We guide your users so they get better results.
 
@@ -145,18 +153,19 @@ Take the plugin on its own, or let us set it up and help your team use it well.
 
 ## How it works
 
-1. **Buy** *(all packages)*: buy the plugin on [Odoo Apps](https://apps.odoo.com/apps/modules/19.0/th_mcp_server). For Recommended or Premium, [email us](mailto:info@techhivesolutions.com?subject=MCP%20Server%20packages) after your purchase.
-2. **Set up** *(all packages)*: install the module and connect your AI assistant with the setup wizard. With Recommended or Premium, we do it with you.
-3. **Train** *(Recommended & Premium)*: we train your users to work in Odoo through their AI assistant, within the access rules you set.
-4. **Coach** *(Premium)*: we help your users ask the right questions, so they get better answers from the data already in Odoo.
-5. **Review** *(Premium)*: a month later, we go over the prompts with your users and revise them where needed.
+1. **Buy** *(all packages)*: buy your Package on Odoo Apps. For Pro and Premium, we email you within one working day to book a session.
+2. **Set up** *(all packages)*: install the module and connect your AI assistant with the setup wizard. With Pro, we do it with you. With Premium, we deploy it for you.
+3. **Train** *(Pro & Premium)*: we train your users to work in Odoo through their AI assistant, within the access rules you set.
+4. **Support** *(Premium)*: ten hours of support for setup questions, access rules and custom tools, used within 90 days. After that, our rate is $29/hour.
+5. **Coach** *(Premium)*: we help your users ask the right questions, so they get better answers from the data already in Odoo.
+6. **Review** *(Premium)*: a month later, we go over the prompts with your users and revise them where needed.
 
 ## Versions
 
 |                   |                                                                                |
 | ----------------- | ------------------------------------------------------------------------------ |
-| **Price**         | $200 USD on Odoo Apps (Basic)                                                  |
-| **Odoo versions** | 16.0 · 17.0 · 18.0 · 19.0                                                      |
+| **Price**         | Basic $200 · Pro $500 · Premium $790 (USD, on Odoo Apps)                       |
+| **Odoo versions** | 16.0 · 17.0 · 18.0 · 19.0 · 20.0                                               |
 | **License**       | OPL-1                                                                          |
 | **Covers**        | All your own databases on one Odoo version: production, staging and test       |
 | **Get it**        | [Odoo Apps listing](https://apps.odoo.com/apps/modules/19.0/th_mcp_server)     |
@@ -165,7 +174,7 @@ Take the plugin on its own, or let us set it up and help your team use it well.
 
 Built by **TechHive Solutions**, a certified Odoo Partner and official Anthropic Claude Partner. We build AI integrations, ERP setups, custom Odoo plugins, and enterprise apps.
 
-For Recommended or a Premium quote, email us. Custom tools, integrations and configuration beyond the packages cost $29/hour. Want to see it first? Book a 15-minute demo by email.
+Questions about a Package? Email us. Custom tools, integrations and configuration beyond the packages cost $29/hour. Want to see it first? Book a 15-minute demo by email.
 
 - 🌐 [techhivesolutions.com](https://techhivesolutions.com)
 - ✉️ [info@techhivesolutions.com](mailto:info@techhivesolutions.com)
